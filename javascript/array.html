@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>JavaScript: array</title>
+
+</head>
+<body>
+	<div class="container">salom</div>
+	<div id="natija">natija</div>
+	<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+	<div class="container">xayr bu boshqa container</div>
+
+	<p>bu boshqa paragraf</p>
+	<script type="text/javascript">
+		var natija = document.getElementById("natija");
+		var container = document.getElementsByClassName("container");
+		var p = document.getElementsByTagName("p");
+		// console.log(container[1].innerHTML);
+
+		for(var i =0;i<container.length;i++){
+			console.log(container[i].innerHTML);
+		}
+
+		for(var i =0;i<p.length;i++){
+			console.log(p[i].innerHTML);
+		}
+
+
+		// var v1=5;
+		// var v2=6;
+		// var v3=7;
+		// var v4=8;
+		// var v5=10;
+		// var v6=12;
+
+		// var orta_arif = (v1+v2+v3+v4+v5+v6)/6;
+
+		// alert(orta_arif);
+
+		// var massiv = [];
+		// massiv[0] = 5;
+		// massiv[1] = 6;
+		// massiv[2] = 7;
+		// massiv[3] = "salom";
+		// massiv[4] = 9;
+
+		// var massiv = [5,6,7,8,15,16];
+		// var soni = massiv.length;
+		
+		// var yigindi = 0;	
+		// for(var i=0; i<soni; i++){
+		// 	yigindi += massiv[i];
+		// }	
+		// var orta_arif = yigindi/soni;
+		// alert(orta_arif);	
+
+		// massiv[6] = 25; //Yangi element qo`shish
+		// console.log(massiv);
+		// console.log(massiv.length);
+
+		// massiv.push(26); //Massiv oxiriga yangi element qo`shish
+		// console.log(massiv);
+		// console.log(massiv.length);
+
+		// console.log(massiv.pop()); //Massivning oxirgi elementini o`chirish
+		// console.log(massiv);
+		// console.log(massiv.length);		
+
+		// massiv.unshift(32); //Massiv boshiga yangi element qo`shish
+		// console.log(massiv);
+		// console.log(massiv.length);
+
+		// massiv.shift(); //Massiv boshidagi elementni o`chirib tashlaydi
+		// console.log(massiv);
+		// console.log(massiv.length);
+
+		// // concat metodi massivlarni qo`shadi
+		// var array1 = ['salom','qale',true];
+		// var array2 = [1,5,7];
+		// var array3 = array1.concat(array2);
+		// console.log(array3);
+
+
+		// delete array3[3]; //massiv elementini o`chiradi lekin o`rni qoladi
+		// console.log(array3);
+		// console.log(array3.length);
+
+		// var t = array3.reverse(); // massivni teskari tartibda chiqarish
+		// console.log(t);
+
+		// var v = array3.slice(2,4); // massiv 2-elementidan 4-elementigacha chiqarish
+		// console.log(v);
+
+		// // join massiv elementlarini satr sifatida bog`lash
+		// var a = ["a","b","c","salom","xayr",1250];
+		// console.log(a.join(" "));
+
+		// var m = [15,9,-25,32,63];
+		// console.log(m.sort(oshishBoyichaTartiblash));
+
+		// function oshishBoyichaTartiblash(a,b){
+		// 	return a-b;
+		// }
+
+		// function kamayishBoyichaTartiblash(a,b){
+		// 	return b-a;
+		// }
+
+		// console.log(m.sort(function(a,b){return b-a;}));
+
+
+		// var multi = [];
+		// multi[0]=5;
+		// multi[1]=15;
+		// multi[2][0]=40;
+		// multi[2][1]=62;
+
+		// var multi = [
+		// 	6, 
+		// 	12,
+		// 	[15,7,9],
+		// 	36,
+		// 	[
+		// 		65,
+		// 		[
+		// 			42,56,205
+		// 		]
+		// 	],
+		// 	'salom',
+		// 	true
+		// ];
+
+		// console.log(multi[2][1]);
+		// console.log(multi[4][1][2]);
+
+	</script>
+</body>
+</html>

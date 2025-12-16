@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Javascript: object</title>
+</head>
+<body>
+	<div id="xabar"></div>
+	<script type="text/javascript"></script>
+	<script type="text/javascript">
+		// Bo`sh obyekt hosil qilish va uni elementlar bilan to`ldirish
+		// var car = car || {};
+
+		// car.make = "Uz Daewoo Auto";
+		// car.color = "Qora";
+		// car.model = "Nexia";
+
+		// car.korsatish = function(){
+		// 	document.getElementById("xabar").innerHTML = "<strong>"+this.make+"</strong> kompaniyasi ishlab chiqargan <strong>"+this.color+"</strong> rangdagi <strong>"+this.model+"</strong> mashina";
+		// }
+
+		// car.korsatish();
+		// document.write(car.make);
+
+		// Obyekt hosil qilish
+		var car = car || {
+			make: "General Motors",
+			color: ["Oq","Qora","Qizil"],
+			model: "Gentra",
+			vazni: "1T",
+			korsatish: function(){
+				document.getElementById("xabar").innerHTML = "<strong>"+this.make+"</strong> kompaniyasi ishlab chiqargan <strong>"+this.color+"</strong> rangdagi <strong>"+this.model+"</strong> mashina";	
+			}
+		};
+
+		// car.korsatish();
+		// document.write(car.make);	
+		// document.write(car['make']);	
+		// var prop = "make";
+		// document.write(car[prop]);	
+		// car['korsatish']();
+
+		// var car2 = car2 || {};
+
+		// Bitta obyektdagi barcha xususiyat va metodlar 2-obyektga o`tadi
+		// for(var xususiyat in car){
+		// 	// car2[xususiyat] = car[xususiyat];
+		// 	console.log(car[xususiyat]);
+		// }
+		// console.log(car.color);
+
+		// car2.make = "Uz Daewoo Auto";
+		// car2.color = "Sariq";
+		// car2.model = "Spark";
+		// car2.yangiXus = "Bu boshqa xususiyat";
+		// console.log(car2);
+
+		// car2.korsatish();
+
+		// Konstruktor
+		function Car(make,model,color){
+			this.make = make || "UzDaewooAuto";
+			this.model = model || "Damas";
+			this.color = color || "Qizil";
+
+			this.korsatish = function(){
+				document.getElementById("xabar").innerHTML += "<strong>"+this.make+"</strong> kompaniyasi ishlab chiqargan <strong>"+this.color+"</strong> rangdagi <strong>"+this.model+"</strong> mashina<br>";		
+			}
+		}
+
+		// Car.mashina();
+
+		var mashina = new Car("General Motors","Nexia","Oq"); 
+		// mashina.korsatish();
+		
+		
+
+		var matiz = new Car("Uz Daewoo","Matiz","Jigarrang");
+		// matiz.korsatish();
+
+		// Car.prototype.vazni = "600kg";
+
+		// document.write(mashina.vazni);
+		// document.write("<br>");
+
+		// document.write(matiz.vazni);
+
+		// Car.prototype.boshqa = function(){
+		// 	alert("bu boshqa funksiya");
+		// }
+
+		// // mashina.boshqa();
+		// matiz.boshqa();
+
+		// statik xususiyat va metodlar
+		Car.xususiyat = "Bu static xususuiyat";
+		Car.metod = function(){
+			alert("Siz statik metodni ishga tushirdingiz!");
+		}
+
+		document.write(Car.xususiyat);
+		Car.metod();
+	</script>
+</body>
+</html>

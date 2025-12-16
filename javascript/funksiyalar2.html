@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Javascript</title>
+</head>
+<body>
+	<script type="text/javascript">
+		// Matematik funksiyalar
+		// console.log(Math.PI); // o`zgarmas pi
+		// console.log(Math.SQRT1_2); 0.5ning kvadrat ildizi
+		// console.log(Math.SQRT2); 2ning kvadrat ildizi
+
+		// console.log(Math.round(1.5)); //sonni yaxlitlash
+		// console.log(Math.ceil(1.1)); //sonni yuqori tarafga yaxlitlash
+		// console.log(Math.floor(1.9)); //sonni quyi tarafga yaxlitlash
+		// console.log(Math.abs(-15)); //sonning moduli
+		//console.log(Math.pow(15,2)); //sonning darajaga ko`tarish
+		// console.log(Math.sqrt(100)); //sonning kvadrat ildizi
+		// console.log(Math.min(15,-5,25,-98,100,51)); //berilgan sonlar ichida eng kichigi
+		// console.log(Math.max(15,-5,25,-98,100,51)); //berilgan sonlar ichida eng kattasi
+		// console.log(Math.random()); //0 va 1 orasidagi ixtiyoriy raqam
+		// console.log(Math.floor(Math.random()*100)); 1 va 100 orasidagi ixtiyoriy son
+
+		// Satrli funksiyalar
+		// var array = [10,21,35,63];
+		// console.log(array);
+		// console.log(array.toString());
+
+		// var satr = "Assalomu, Alaykum, Qalay, ishlar";
+		// console.log(satr.length); //satrdagi belgilar soni
+
+		// console.log(satr.toLowerCase()); //kichik harflarda chiqarish
+		// console.log(satr.toUpperCase()); //katta harflarda chiqarish
+		// console.log(satr.indexOf("a")); //satrdagi 'al' ifodasining pozitsiyasi
+		// console.log(satr.indexOf("xayr")); //-1 satrda unday yozuv yo`qligini bildiradi
+		// console.log(satr.lastIndexOf("a")); //oxirgi a ning pozitsiyasi
+		// console.log(satr.split(" ")); //oxirgi a ning pozitsiyasi
+		// console.log(satr.substring(4,7)) //satrning 4-elementidan 7-elementigacha chiqarish
+		// console.log(satr.substr(4,7)) //satrning 4-elementidan 7ta element chiqarish
+
+		// Sana va vaqtga doir funksiyalar
+		// var bugun = new Date();
+		// console.log(bugun);
+
+		// var sana = new Date("31 Dec 2017 23:59:59 GMT");
+		// console.log(sana);
+
+		// var sana = new Date(2017,11,31,23,59,59);
+		// console.log(sana);
+
+		// var sana =new Date(10000);
+		// console.log(sana);		
+
+		var sana = new Date();
+		// sana.setFullYear(2019);
+		// sana.setMonth(10);
+		// sana.setDate(12);
+		// sana.setHours(10);
+		// sana.setMinutes(25);
+		// sana.setSeconds(42);
+		// sana.setMilliseconds(5);
+		// console.log(sana.getFullYear()+" "+sana.getHours()+":"+sana.getMinutes()+":"+sana.getMinutes());
+
+		// sana.setUTCHours(12);
+		// console.log(sana.getUTCHours());
+		console.log(sana.toLocaleString());
+		console.log(sana.toUTCString());
+		console.log(sana.getTimezoneOffset());
+
+	</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript: shart operatori</title>
+</head>
+<body>
+    <div id="xabar"></div>
+    <script type="text/javascript">
+var a=5;
+var b=0;
+                         //false,0,"",null,undefined,NaN, --false qiymat qaytaradi shular
+// if(a==5||b>3){
+//     document.getElementById("xabar").textContent ="rost";
+// }
+// else{
+    
+//     document.getElementById("xabar").textContent ="yolgon";
+// }
+
+
+
+var c="5";
+// if(a!==c){
+//     document.getElementById("xabar").textContent ="rost";
+// }
+// else{
+//     document.getElementById("xabar").textContent ="yolgon";
+// }
+// if(c==5){
+//     console.log('salom');
+//     alert("u 5ga teng");
+// }
+// else
+//     alert("u 5ga teng emas");
+
+
+
+
+    // var chiqar  =(c===5) ? "u 5ga teng" : "u 5ga teng emas";
+    // alert(chiqar);
+
+
+    var tek=confirm("siz rostan ham shu amalni qimoqchimisiz?")
+    if(tek){
+        document.getElementById("xabar").innerHTML="<span style='color:green'>u shu amalni qilishni istaydi</span>";
+    }
+    else{
+        document.getElementById("xabar").innerHTML="<span style='color:red'>u bu amalni qilishni istamaydi</span>";
+    }
+    </script>
+</body>
+</html>

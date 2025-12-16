@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Vazifa</title>
+	<style type="text/css">
+		#natija{
+			color:red;
+			font-weight:bold;
+		}
+	</style>
+</head>
+<body>
+	<div id="natija"></div>
+	<form method="post" action="boshqa.php" id="myForm">
+		<label>1-katet: <input type="text" name="katet1"></label><br>
+		<label>2-katet: <input type="text" name="katet2"></label><br>
+		<input type="submit" name="hisobla" value="Hisoblash">
+	</form>
+
+	<script type="text/javascript">
+		// onclick hodisasi bilan
+		// document.querySelector("input[type='submit']").onclick = function(event){
+		// 	event.preventDefault();
+		// 	var katet1 = parseInt(document.querySelector("input[name='katet1']").value);
+		// 	var katet2 = parseInt(document.querySelector("input[name='katet2']").value);
+
+		// 	var gipotenuza = Math.sqrt(Math.pow(katet1,2)+Math.pow(katet2,2));
+		// 	document.getElementById('natija').innerHTML = gipotenuza;
+		// };	
+
+		// onsubmit hodisasi bilan
+		document.getElementById("myForm").onsubmit = function(event){
+			event.preventDefault();
+			var katet1 = parseInt(document.querySelector("input[name='katet1']").value);
+			var katet2 = parseInt(document.querySelector("input[name='katet2']").value);
+
+			var gipotenuza = Math.sqrt(Math.pow(katet1,2)+Math.pow(katet2,2));
+			document.getElementById('natija').innerHTML = gipotenuza;
+		};	
+	</script>
+</body>
+</html>
